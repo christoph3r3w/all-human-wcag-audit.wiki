@@ -1,7 +1,7 @@
-****I tested the website of the government of Curacao to see how accessible it is. here are my results.****
+****I tested the website of the government of Curaçao to see how accessible it is. here are my results.****
 
 ## Lighthouse test results
-It scored 74 points for accessibility
+The website scored 74 points for accessibility
 * The headings were not in proper sequential order 
 * The foreground and background colors did not have good contrast to differentiate them 
   from each other. 
@@ -18,16 +18,17 @@ It scored 74 points for accessibility
 ## Handmatig and Interactive elements test results  
 I did this test according to the A11y checklist, and I had the following results.
 
-**Can be fixed**
-* There is no visual cue around the selected object when navigating with the tab key.
+**Can be fixed**🛠️
+* There is no visual cue around selected objects when navigating with the tab key.
 > This can be fixed by giving every element with a tabindex a border that makes it more apparent.
 * Some ARIA labels are missing.
 * some of the links in the navigation bar become light-yellow during hover or active state when the website is in mobile mode. Which is not good for visibility since the background is white.
+
 ![Screenshot 2023-10-17 193557](https://github.com/christoph3r3w/all-human-wcag-audit/assets/144007933/00292fff-bb5d-46e7-a339-b57ed7d2645c)
 ![Screenshot 2023-10-17 193635](https://github.com/christoph3r3w/all-human-wcag-audit/assets/144007933/20f59561-b502-497f-a6cc-2f9f2d513a70)
 ![Screenshot 2023-10-17 193645](https://github.com/christoph3r3w/all-human-wcag-audit/assets/144007933/820208c9-c79c-4d81-a330-dbee5ac24bbb)
 
-**What was good**
+**What was good**👍
 * every page has a unique title
 * They made sure that animations are subtle and do not flash too much.
 
@@ -39,7 +40,8 @@ I used NVDA for this test and these are the results:
 
 ## Headings and landmark test 
 * The website had a decent heading hierarchy.
-* haven't seen any role assigned to any element.
+* Some of the elements don't have an assigned role.
 
-
+![Screenshot 2023-10-17 212828](https://github.com/christoph3r3w/all-human-wcag-audit/assets/144007933/f93e0016-3864-4dcc-bd0d-73cca2b25764)
+> This is the accessibility tree for a link that goes to the _news_ page
 
