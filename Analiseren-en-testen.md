@@ -10,6 +10,7 @@ It scored 74 points for accessibility
 
   > You can also use the dev tool in the browser to check the contrast ratio.
 * Some of the images and iframes don’t have an alt name or title that can be read by screen readers
+
 ![Screenshot 2023-10-16 115829](https://github.com/christoph3r3w/all-human-wcag-audit/assets/144007933/b2b442b0-b5c7-4886-89fc-ad1c4b3f8d07)
 ![Screenshot 2023-10-16 120237](https://github.com/christoph3r3w/all-human-wcag-audit/assets/144007933/e0683a5b-f022-49e8-b67d-6046059d1ed1)
 ![Screenshot 2023-10-16 120133](https://github.com/christoph3r3w/all-human-wcag-audit/assets/144007933/1ae0744c-3d3e-4370-acff-ed04913af883)
