@@ -16,9 +16,9 @@ It scored 74 points for accessibility
 ![Screenshot 2023-10-16 120133](https://github.com/christoph3r3w/all-human-wcag-audit/assets/144007933/1ae0744c-3d3e-4370-acff-ed04913af883)
 
 ## Handmatig and Interactive elements test results  
-**Can be fixed**
-
 I did this test according to the A11y checklist, and I had the following results.
+
+**Can be fixed**
 * There is no visual cue around the selected object when navigating with the tab key.
 > This can be fixed by giving every element with a tabindex a border that makes it more apparent.
 * Some ARIA labels are missing.
